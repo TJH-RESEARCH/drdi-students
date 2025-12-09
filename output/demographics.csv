@@ -1,0 +1,29 @@
+category,group,n,perc
+Semester,Fall 2021,43,0.4673913043478261
+Semester,Fall 2022,25,0.2717391304347826
+Semester,Spring 2022,24,0.2608695652173913
+Gender,Female,60,0.6521739130434783
+Gender,Male,28,0.30434782608695654
+Gender,Non-binary,3,0.03260869565217391
+Gender,NA,1,0.010869565217391304
+College Year,Freshman,50,0.5434782608695652
+College Year,Sophomore,11,0.11956521739130435
+College Year,Junior,1,0.010869565217391304
+College Year,Senior,9,0.09782608695652174
+College Year,Post-Grad,18,0.1956521739130435
+College Year,NA,3,0.03260869565217391
+Race/Ethnicity,Asian or Asian American,9,0.09782608695652174
+Race/Ethnicity,Black or African American,12,0.13043478260869565
+Race/Ethnicity,Hispanic or Latino,46,0.5
+Race/Ethnicity,Native Hawaiian or Pacific Islander,1,0.010869565217391304
+Race/Ethnicity,White or Caucasian,35,0.3804347826086957
+Race/Ethnicity,Other,1,0.010869565217391304
+Family Income,<10K,23,0.25
+Family Income,10-20,8,0.08695652173913043
+Family Income,20-35,7,0.07608695652173914
+Family Income,35-50,14,0.15217391304347827
+Family Income,50-100,12,0.13043478260869565
+Family Income,>100K,17,0.18478260869565216
+Family Income,NA,11,0.11956521739130435
+Median,Age,19,NA
+SD,Age,1.4904223400585142,NA

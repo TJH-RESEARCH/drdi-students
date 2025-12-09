@@ -1,0 +1,86 @@
+
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+Zotero/
+Desktop/
+Documents/
+.CFUserTextEncoding
+.DS_Store
+.Renviron
+.Renviron_backup
+.bash_history
+.bash_profile
+.cache/
+.cmdstan/
+.conda/
+.condarc
+.config/
+.cups/
+.docker/
+.gitconfig
+.ipython/
+.lesshst
+.local/
+.matplotlib/
+.ssh/
+.swiftpm/
+.tcshrc
+.viminfo
+.vscode/
+.xonshrc
+.zcompdump-Monsters-MacBook-Air-5.9
+.zcompdump-Monsters-MacBook-Air-5.9.zwc
+.zsh_history
+.zsh_sessions/
+iCloud
+
+
+### R Default ###
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+/*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+### R.Bookdown Stack ###
+# R package: bookdown caching files
+/*_files/
+
+
+# Data files
+data/
